@@ -1,0 +1,62 @@
+# Starship 简洁配置
+
+format = "$os$username$directory$git_branch$git_status$cmd_duration$character"
+
+right_format = "$nodejs$python$java$rust$golang"
+
+[os]
+disabled = true
+
+[username]
+show_always = true
+style_user = "bold blue"
+format = "$user"
+
+[directory]
+style = "cyan"
+truncation_length = 2
+truncate_to_repo = true
+
+[git_branch]
+symbol = ""
+style = "green"
+format = "[$branch]($style) "
+
+[git_status]
+style = "yellow"
+format = "($all_status$ahead_behind) "
+
+[nodejs]
+symbol = ""
+style = "green"
+format = "[$version]($style) "
+
+[rust]
+symbol = ""
+style = "green"
+format = "[$version]($style) "
+
+[golang]
+symbol = ""
+style = "green"
+format = "[$version]($style) "
+
+[python]
+symbol = ""
+style = "green"
+format = "[$version]($style) "
+
+[java]
+symbol = ""
+style = "green"
+format = "[$version]($style) "
+
+[cmd_duration]
+format = "in $duration"
+style = "red"
+disabled = false
+
+[character]
+success_symbol = "❯"
+error_symbol = "❯"
+vimcmd_symbol = "❮"
